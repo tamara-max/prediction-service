@@ -8,7 +8,7 @@ const predictionService = require(
 
 const PORT = process.env.PORT || 3002;
 const MONGO_URI =
-    process.env.MONGO_URI || "mongodb://localhost:27017/prediction_db";
+    process.env.MONGO_URI || "mongodb://localhost:27017/prediction";
 
 async function iniciar() {
 
